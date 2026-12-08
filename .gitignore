@@ -7,3 +7,6 @@ wandb/
 *.eval
 *.parquet
 datasets/
+
+# generated, not tracked
+logs/
